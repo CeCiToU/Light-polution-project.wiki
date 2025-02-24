@@ -6,8 +6,8 @@
 
 ## Components
 
-+ Kit K2291 Stepper motor 28BYJ-48 ([Buy](https://elimex.bg/product/86265-kit-k2291-stupkov-motor-28byj-48), [Check schema](https://github.com/CeCiToU/Light-polution-project/wiki/Circuit#uln2003-stepper-motor-driver-schema)).
-+ Stepper Motor MP2835 12V ([Buy](https://www.amazon.com/SIBBLE-Conditioner-Stepper-28BYJ48-Ventilation/dp/B0D2T4CR98)).
++ Stepper motors W-24BYJ ([Buy](http://maintexpt.com/product2/BYJjsbjdj03e/618.html), [Check schema](https://github.com/CeCiToU/Light-polution-project/wiki/Circuit#uln2003-stepper-motor-driver-schema)).
+  - Can replace with 28BYJ-48 + ULN2003 ([Buy](https://elimex.bg/product/86266-kit-k2258-modul-za-upravlenie-na-stupkov-motor-28byj-48-uln2003)).
 + Kit K2140 Sensor with 4 channels for detecting objects ([Buy](https://elimex.bg/product/74896-kit-k2140-senzor-s-4-kanala-za-zasichane-na-obekti),  [Check schema](https://github.com/CeCiToU/Light-polution-project/wiki/Circuit#kit-k2140-schema)).
 + Kit K2063 Infrared distance module ([Buy](https://elimex.bg/product/74801-kit-k2063-infracherven-modul-za-distantsiya)).
 + SWITCH IRS201-6C RED ([Buy](https://elimex.bg/product/84726-switch-irs201-6c-red)).
