@@ -14,3 +14,8 @@
 + SWITCH KN3C-101P ([Buy](https://elimex.bg/product/84726-switch-irs201-6c-red)).
 + Mains adapter 12V/2A DC 1.7mmX4.0mm ([Buy](https://elimex.bg/product/84605-adapter-mrevow-12-2a-dc-1-7mm-4-0mm)).
 + Kit K526 Pulse power supply - DC input 7.5-45V output 5V/3A 2xUSB ([Buy](https://elimex.bg/product/77704-kit-k526-impulsno-zahranvane-dc-vh-7-5-45v-izh-5v3a-2xusb)).
+
+## Contributors
++ **Emil Petrov** -  Coding the Arduino, assembling the Arduino.
++ **Tsvetoslav Angelov** - Coding the Arduino, assembling the Arduino, documentation.
++ **Daniela Kremenska** - 3D modelling.
